@@ -1,2 +1,2 @@
 # Responsive-
-one
+one media query 
